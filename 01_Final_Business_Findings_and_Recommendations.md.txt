@@ -1,0 +1,142 @@
+
+# Final Business Findings and Recommendations
+
+## 1. Executive Summary
+
+This project evaluates business performance across 500 orders, 100 customers, 500 delivery records, and 20 operations staff members.
+
+The analysis focuses on overall business performance, regional performance, monthly trends, customer contribution, delivery efficiency, and workforce distribution.
+
+The findings highlight differences in regional performance, recurring delivery delays, monthly fluctuations in order completion, and opportunities to improve operational efficiency.
+
+## 2. Key Business Findings
+
+### 2.1 Overall Business Performance
+
+1. The business recorded 500 orders with a total order value of AED 3,452,933.76.
+2. The average order value was AED 6,905.87.
+3. The overall order completion rate was 70.40%.
+4. Pending orders accounted for 19.60%, while cancelled orders accounted for 10%.
+
+**Key finding:** The business generates substantial order value, but approximately 30% of orders were either pending or cancelled. Improving order completion should be a management priority.
+
+### 2.2 Regional Performance
+
+1. North recorded 127 orders, with 50 pending orders.
+2. South recorded 122 orders, with 48 pending orders.
+3. East recorded 24 cancelled orders out of 125 orders.
+4. West recorded 25 cancelled orders out of 126 orders.
+5. North and South experienced higher pending order levels, while East and West experienced higher cancellation levels.
+
+**Key finding:** Different regions face different operational challenges. Pending orders require attention in North and South, while cancellation patterns require investigation in East and West.
+
+### 2.3 Monthly Performance
+
+1. November recorded the highest monthly order value at AED 334,166.80.
+2. December recorded the highest order volume, with 44 orders.
+3. January recorded the highest completion rate at 81.40%.
+4. September recorded the lowest completion rate at 57.50%.
+5. Order completion performance improved in November but declined again in December.
+
+**Key finding:** Monthly performance fluctuates considerably. Management should investigate the reasons behind lower completion rates during weaker months and identify practices associated with stronger performance.
+
+### 2.4 Customer Performance
+
+1. The top 10 customers generated AED 506,648.35 in order value.
+2. Their combined contribution represented 14.67% of total customer order value.
+3. The remaining customers contributed 85.33%.
+4. Customer order volumes and completion performance varied across individual customers.
+5. Some high-value customers had pending or cancelled orders, while others demonstrated stronger completion performance.
+
+**Key finding:** Revenue is not heavily concentrated among the top 10 customers. However, customer-level order completion should be monitored to protect revenue and improve customer relationships.
+
+### 2.5 Delivery Performance
+
+1. The business recorded 500 delivery records.
+2. A total of 352 deliveries were completed, while 148 remained outstanding.
+3. Of the completed deliveries, 301 were on time and 51 were delayed.
+4. The overall on-time delivery rate was 85.51%.
+5. North and South accounted for 48 of the 51 delayed deliveries.
+6. All 51 delayed deliveries experienced a two-day delay.
+
+**Key finding:** Delivery performance is significantly weaker in North and South. The recurring two-day delay pattern requires further investigation.
+
+### 2.6 Workforce Distribution
+
+1. The organization has 20 operations staff members across four departments.
+2. Operations has 6 employees.
+3. Customer Service and Logistics have 5 employees each.
+4. Warehouse has 4 employees.
+5. Workforce distribution varies across departments and regions.
+
+**Key finding:** Workforce allocation should be evaluated alongside regional workload, order volumes, and delivery performance to identify potential resource gaps.
+
+## 3. Consolidated Management Recommendations
+
+### 3.1 Improve Order Completion
+
+- Monitor pending orders through regular operational reports.
+- Identify reasons for order delays and cancellations.
+- Establish follow-up procedures for orders that remain incomplete.
+- Track order completion rates by region and month.
+
+### 3.2 Improve Regional Performance
+
+- Investigate pending orders in North and South.
+- Examine cancellation patterns in East and West.
+- Compare regional processes to identify differences in operational performance.
+- Introduce region-specific performance targets.
+
+### 3.3 Strengthen Delivery Operations
+
+- Investigate the recurring two-day delivery delay pattern.
+- Review dispatch schedules and transportation arrangements in North and South.
+- Monitor outstanding deliveries and establish escalation procedures.
+- Track on-time delivery rates by region.
+
+### 3.4 Improve Customer Management
+
+- Monitor order completion performance for high-value customers.
+- Follow up on pending customer orders.
+- Investigate repeated cancellations and incomplete orders.
+- Maintain customer relationship activities to support retention and repeat business.
+
+### 3.5 Optimize Workforce Allocation
+
+- Evaluate regional workloads and employee capacity.
+- Review staffing requirements in North and South.
+- Assess coordination between Logistics, Operations, Customer Service, and Warehouse.
+- Use workload and productivity information before making staffing decisions.
+
+### 3.6 Strengthen Business Performance Monitoring
+
+- Develop a centralized business performance dashboard.
+- Monitor key performance indicators regularly.
+- Compare actual performance across regions and months.
+- Use data-driven insights to support management decisions.
+
+## 4. Recommended Key Performance Indicators (KPIs)
+
+| Business Area | KPI | Current Performance |
+|---|---|---:|
+| Order Management | Order Completion Rate | 70.40% |
+| Order Management | Pending Order Rate | 19.60% |
+| Order Management | Cancellation Rate | 10.00% |
+| Sales | Average Order Value | AED 6,905.87 |
+| Customer Analysis | Top 10 Customer Revenue Contribution | 14.67% |
+| Delivery | On-Time Delivery Rate | 85.51% |
+| Delivery | Outstanding Deliveries | 148 |
+| Delivery | Average Delivery Days | 4.00 |
+| Workforce | Total Operations Staff | 20 |
+
+## 5. Conclusion
+
+The analysis demonstrates how SQL-based business analysis can transform operational data into meaningful business insights.
+
+The findings identify opportunities to improve order completion, regional performance, delivery efficiency, customer management, and workforce allocation.
+
+The most important areas requiring management attention are the high pending order levels in North and South, cancellation patterns in East and West, and recurring delivery delays in North and South.
+
+By monitoring relevant KPIs, investigating operational issues, and implementing targeted improvements, management can strengthen business performance and make more informed decisions.
+
+The findings also provide a foundation for developing an interactive business performance dashboard using Power BI.
