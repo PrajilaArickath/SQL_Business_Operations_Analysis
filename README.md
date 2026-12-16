@@ -9,23 +9,21 @@ The objective of this project is to transform operational data into meaningful b
 ## Dashboard Preview
 
 ### Page 1 – Executive Overview
-![Executive Overview](https://raw.githubusercontent.com/PrajilaArickath/SQL_Business_Operations_Analysis/main/05_Dashboard/01_Executive_Overview.png)
+![Executive Overview](01_Executive_Overview.png)
 
 ### Page 2 – Operational & Delivery Analysis
-![Operational and Delivery Analysis](https://raw.githubusercontent.com/PrajilaArickath/SQL_Business_Operations_Analysis/main/05_Dashboard/02_Operational_And_Delivery_Analysis.png)
+![Operational and Delivery Analysis](02_Operational_And_Delivery_Analysis.png)
 
 ### Page 3 – Management Insights & Recommendations
-![Management Insights and Recommendations](https://raw.githubusercontent.com/PrajilaArickath/SQL_Business_Operations_Analysis/main/05_Dashboard/03_Management_Insights_and_Recommendations.png)
+![Management Insights and Recommendations](03_Management_Insights_and_Recommendations.png)
 
 ---
 
 ## Quick Links
 
-- [Dataset (Excel workbook)](https://github.com/PrajilaArickath/SQL_Business_Operations_Analysis/blob/main/01_Dataset/Business_Operations_Analysis_database.xlsx)
-- [SQL Queries](https://github.com/PrajilaArickath/SQL_Business_Operations_Analysis/tree/main/02_SQL_Queries)
-- [Business Analysis](https://github.com/PrajilaArickath/SQL_Business_Operations_Analysis/tree/main/03_Analysis)
-- [Findings and Recommendations](https://github.com/PrajilaArickath/SQL_Business_Operations_Analysis/tree/main/04_Findings_and_Recommendations)
-- [Power BI Dashboard (.pbix)](https://github.com/PrajilaArickath/SQL_Business_Operations_Analysis/blob/main/05_Dashboard/BUSINESS_OPERATIONS_ANALYSIS_DASHBOARD.pbix)
+- [Dataset (Excel workbook)](Business_Operations_Analysis_database.xlsx)
+- [Power BI Dashboard (.pbix)](BUSINESS_OPERATIONS_ANALYSIS_DASHBOARD.pbix)
+- [SQL Queries](#sql-analysis)
 
 ---
 
@@ -54,7 +52,7 @@ Using SQL queries and an interactive Power BI dashboard, the analysis identifies
 
 ## Dataset Overview
 
-The dataset is provided as a single Excel workbook, [Business_Operations_Analysis_database.xlsx](https://github.com/PrajilaArickath/SQL_Business_Operations_Analysis/blob/main/01_Dataset/Business_Operations_Analysis_database.xlsx), with four sheets:
+The dataset is provided as a single Excel workbook, [Business_Operations_Analysis_database.xlsx](Business_Operations_Analysis_database.xlsx), with four sheets:
 
 | Table | Records | Description |
 |---|---|---|
@@ -149,17 +147,15 @@ Regional delay rates among physically delivered orders:
 
 ## SQL Analysis
 
-The SQL scripts are in the [02_SQL_Queries](https://github.com/PrajilaArickath/SQL_Business_Operations_Analysis/tree/main/02_SQL_Queries) folder:
-
 | Script | Focus |
 |---|---|
-| [01_Database_and_Table_Setup.sql](https://github.com/PrajilaArickath/SQL_Business_Operations_Analysis/blob/main/02_SQL_Queries/01_Database_and_Table_Setup.sql) | Database and table creation |
-| [02_SQL_Joins.sql](https://github.com/PrajilaArickath/SQL_Business_Operations_Analysis/blob/main/02_SQL_Queries/02_SQL_Joins.sql) | INNER JOIN and LEFT JOIN queries |
-| [03_Aggregations_and_Grouping.sql](https://github.com/PrajilaArickath/SQL_Business_Operations_Analysis/blob/main/02_SQL_Queries/03_Aggregations_and_Grouping.sql) | Aggregate functions and GROUP BY |
-| [04_Subqueries.sql](https://github.com/PrajilaArickath/SQL_Business_Operations_Analysis/blob/main/02_SQL_Queries/04_Subqueries.sql) | Subqueries |
-| [05_CTEs.sql](https://github.com/PrajilaArickath/SQL_Business_Operations_Analysis/blob/main/02_SQL_Queries/05_CTEs.sql) | Common Table Expressions |
-| [06_Window_Functions.sql](https://github.com/PrajilaArickath/SQL_Business_Operations_Analysis/blob/main/02_SQL_Queries/06_Window_Functions.sql) | Window functions |
-| [07_Business_Analysis.sql](https://github.com/PrajilaArickath/SQL_Business_Operations_Analysis/blob/main/02_SQL_Queries/07_Business_Analysis.sql) | Business KPI and performance analysis |
+| [01_Database_and_Table_Setup.sql](01_Database_and_Table_Setup.sql) | Database and table creation |
+| [02_SQL_Joins.sql](02_SQL_Joins.sql) | INNER JOIN and LEFT JOIN queries |
+| [03_Aggregations_and_Grouping.sql](03_Aggregations_and_Grouping.sql) | Aggregate functions and GROUP BY |
+| [04_Subqueries.sql](04_Subqueries.sql) | Subqueries |
+| [05_CTEs.sql](05_CTEs.sql) | Common Table Expressions |
+| [06_Window_Functions.sql](06_Window_Functions.sql) | Window functions |
+| [07_Business_Analysis.sql](07_Business_Analysis.sql) | Business KPI and performance analysis |
 
 The business analysis covers:
 
@@ -189,7 +185,7 @@ SQL techniques used include:
 
 ## Power BI Dashboard
 
-The interactive dashboard contains three pages (screenshots are shown in the Dashboard Preview above). The Power BI file can be downloaded here: [BUSINESS_OPERATIONS_ANALYSIS_DASHBOARD.pbix](https://github.com/PrajilaArickath/SQL_Business_Operations_Analysis/blob/main/05_Dashboard/BUSINESS_OPERATIONS_ANALYSIS_DASHBOARD.pbix)
+The interactive dashboard contains three pages (screenshots are shown in the Dashboard Preview above). The Power BI file can be downloaded here: [BUSINESS_OPERATIONS_ANALYSIS_DASHBOARD.pbix](BUSINESS_OPERATIONS_ANALYSIS_DASHBOARD.pbix)
 
 **Page 1 – Executive Overview**
 - Overall business KPIs
@@ -210,38 +206,6 @@ The interactive dashboard contains three pages (screenshots are shown in the Das
 - Regional performance challenges
 - Order fulfilment issues
 - Management recommendations
-
-## Project Structure
-
-```
-SQL_Business_Operations_Analysis/
-│
-├── 01_Dataset/
-│   └── Business_Operations_Analysis_database.xlsx
-│
-├── 02_SQL_Queries/
-│   ├── 01_Database_and_Table_Setup.sql
-│   ├── 02_SQL_Joins.sql
-│   ├── 03_Aggregations_and_Grouping.sql
-│   ├── 04_Subqueries.sql
-│   ├── 05_CTEs.sql
-│   ├── 06_Window_Functions.sql
-│   └── 07_Business_Analysis.sql
-│
-├── 03_Analysis/
-│   └── 01_Business_Performance_Analysis.md
-│
-├── 04_Findings_and_Recommendations/
-│   └── 01_Final_Business_Findings_and_Recommendations.md
-│
-├── 05_Dashboard/
-│   ├── BUSINESS_OPERATIONS_ANALYSIS_DASHBOARD.pbix
-│   ├── 01_Executive_Overview.png
-│   ├── 02_Operational_And_Delivery_Analysis.png
-│   └── 03_Management_Insights_and_Recommendations.png
-│
-└── README.md
-```
 
 ## Project Limitations
 
