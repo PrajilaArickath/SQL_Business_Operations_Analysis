@@ -9,13 +9,23 @@ The objective of this project is to transform operational data into meaningful b
 ## Dashboard Preview
 
 ### Page 1 – Executive Overview
-![Executive Overview](05_Dashboard/01_Executive_Overview.png)
+![Executive Overview](https://raw.githubusercontent.com/PrajilaArickath/SQL_Business_Operations_Analysis/main/05_Dashboard/01_Executive_Overview.png)
 
 ### Page 2 – Operational & Delivery Analysis
-![Operational and Delivery Analysis](05_Dashboard/02_Operational_And_Delivery_Analysis.png)
+![Operational and Delivery Analysis](https://raw.githubusercontent.com/PrajilaArickath/SQL_Business_Operations_Analysis/main/05_Dashboard/02_Operational_And_Delivery_Analysis.png)
 
 ### Page 3 – Management Insights & Recommendations
-![Management Insights and Recommendations](05_Dashboard/03_Management_Insights_and_Recommendations.png)
+![Management Insights and Recommendations](https://raw.githubusercontent.com/PrajilaArickath/SQL_Business_Operations_Analysis/main/05_Dashboard/03_Management_Insights_and_Recommendations.png)
+
+---
+
+## Quick Links
+
+- [Dataset (Excel workbook)](https://github.com/PrajilaArickath/SQL_Business_Operations_Analysis/blob/main/01_Dataset/Business_Operations_Analysis_database.xlsx)
+- [SQL Queries](https://github.com/PrajilaArickath/SQL_Business_Operations_Analysis/tree/main/02_SQL_Queries)
+- [Business Analysis](https://github.com/PrajilaArickath/SQL_Business_Operations_Analysis/tree/main/03_Analysis)
+- [Findings and Recommendations](https://github.com/PrajilaArickath/SQL_Business_Operations_Analysis/tree/main/04_Findings_and_Recommendations)
+- [Power BI Dashboard (.pbix)](https://github.com/PrajilaArickath/SQL_Business_Operations_Analysis/blob/main/05_Dashboard/BUSINESS_OPERATIONS_ANALYSIS_DASHBOARD.pbix)
 
 ---
 
@@ -37,31 +47,29 @@ Using SQL queries and an interactive Power BI dashboard, the analysis identifies
 
 ## Tools & Technologies
 
-- **SQL Server (SSMS):** Database creation, data querying, aggregation, joins, business analysis and KPI calculations.
+- **SQL Server (SSMS):** Data querying, aggregation, joins, business analysis and KPI calculations.
 - **Power BI Desktop:** Data modelling, DAX measures, interactive dashboards and visual analysis.
-- **Excel:** Dataset review, organisation and preparation.
+- **Excel:** Dataset review and organisation.
 - **GitHub:** Project documentation, version control and portfolio presentation.
 
 ## Dataset Overview
 
-The database contains four tables stored in a single Excel workbook, with each table organised in a separate worksheet.
+The dataset is provided as a single Excel workbook, [Business_Operations_Analysis_database.xlsx](https://github.com/PrajilaArickath/SQL_Business_Operations_Analysis/blob/main/01_Dataset/Business_Operations_Analysis_database.xlsx), with four sheets:
 
-| Worksheet | Records | Description |
-|---|---:|---|
+| Table | Records | Description |
+|---|---|---|
 | Customers | 100 | Customer information |
 | Orders | 500 | Order values, dates, regions and statuses |
 | Deliveries | 500 | Delivery statuses and delivery performance |
-| Operations_Staff | 20 | Employee and departmental distribution |
+| Operations Staff | 20 | Employee and departmental distribution |
 | **Total** | **1,120** | Records across four tables |
 
-- Source workbook: `01_Dataset/Business_Operations_Analysis_database.xlsx`
-- Currency: AED.
-- The original database was created and queried in SQL Server. Power BI was connected directly to SQL Server.
+Currency: AED
 
 ## Key Business Performance Metrics
 
 | KPI | Result |
-|---|---:|
+|---|---|
 | Total Orders | 500 |
 | Total Order Value | AED 3,452,933.76 |
 | Average Order Value | AED 6,905.87 |
@@ -112,7 +120,7 @@ The database contains four tables stored in a single Excel workbook, with each t
 Regional delay rates among physically delivered orders:
 
 | Region | Delivery Delay Rate |
-|---|---:|
+|---|---|
 | South | 32.88% |
 | North | 31.17% |
 | East | 1.98% |
@@ -141,17 +149,17 @@ Regional delay rates among physically delivered orders:
 
 ## SQL Analysis
 
-The SQL scripts are available in the `02_SQL_Queries` folder.
+The SQL scripts are in the [02_SQL_Queries](https://github.com/PrajilaArickath/SQL_Business_Operations_Analysis/tree/main/02_SQL_Queries) folder:
 
 | Script | Focus |
 |---|---|
-| 01_Database_and_Table_Setup.sql | Database and table creation |
-| 02_SQL_Joins.sql | INNER JOIN and LEFT JOIN queries |
-| 03_Aggregations_and_Grouping.sql | Aggregate functions and GROUP BY |
-| 04_Subqueries.sql | Subqueries |
-| 05_CTEs.sql | Common Table Expressions |
-| 06_Window_Functions.sql | Window functions |
-| 07_Business_Analysis.sql | Business KPI and performance analysis |
+| [01_Database_and_Table_Setup.sql](https://github.com/PrajilaArickath/SQL_Business_Operations_Analysis/blob/main/02_SQL_Queries/01_Database_and_Table_Setup.sql) | Database and table creation |
+| [02_SQL_Joins.sql](https://github.com/PrajilaArickath/SQL_Business_Operations_Analysis/blob/main/02_SQL_Queries/02_SQL_Joins.sql) | INNER JOIN and LEFT JOIN queries |
+| [03_Aggregations_and_Grouping.sql](https://github.com/PrajilaArickath/SQL_Business_Operations_Analysis/blob/main/02_SQL_Queries/03_Aggregations_and_Grouping.sql) | Aggregate functions and GROUP BY |
+| [04_Subqueries.sql](https://github.com/PrajilaArickath/SQL_Business_Operations_Analysis/blob/main/02_SQL_Queries/04_Subqueries.sql) | Subqueries |
+| [05_CTEs.sql](https://github.com/PrajilaArickath/SQL_Business_Operations_Analysis/blob/main/02_SQL_Queries/05_CTEs.sql) | Common Table Expressions |
+| [06_Window_Functions.sql](https://github.com/PrajilaArickath/SQL_Business_Operations_Analysis/blob/main/02_SQL_Queries/06_Window_Functions.sql) | Window functions |
+| [07_Business_Analysis.sql](https://github.com/PrajilaArickath/SQL_Business_Operations_Analysis/blob/main/02_SQL_Queries/07_Business_Analysis.sql) | Business KPI and performance analysis |
 
 The business analysis covers:
 
@@ -176,16 +184,12 @@ SQL techniques used include:
 - Subqueries and conditional aggregation
 - Common Table Expressions (CTEs)
 - Window functions
-- Business KPI calculations
+- Common business KPI calculations
 - NULL handling and data analysis
 
 ## Power BI Dashboard
 
-The interactive dashboard contains three pages.
-
-The Power BI report is available at:
-
-`05_Dashboard/BUSINESS_OPERATIONS_ANALYSIS_DASHBOARD.pbix`
+The interactive dashboard contains three pages (screenshots are shown in the Dashboard Preview above). The Power BI file can be downloaded here: [BUSINESS_OPERATIONS_ANALYSIS_DASHBOARD.pbix](https://github.com/PrajilaArickath/SQL_Business_Operations_Analysis/blob/main/05_Dashboard/BUSINESS_OPERATIONS_ANALYSIS_DASHBOARD.pbix)
 
 **Page 1 – Executive Overview**
 - Overall business KPIs
@@ -209,15 +213,11 @@ The Power BI report is available at:
 
 ## Project Structure
 
-```text
+```
 SQL_Business_Operations_Analysis/
 │
 ├── 01_Dataset/
 │   └── Business_Operations_Analysis_database.xlsx
-│       ├── Customers
-│       ├── Orders
-│       ├── Deliveries
-│       └── Operations_Staff
 │
 ├── 02_SQL_Queries/
 │   ├── 01_Database_and_Table_Setup.sql
@@ -258,7 +258,5 @@ The analysis moves beyond reporting business figures to investigate operational 
 ---
 
 **Prajila Mele Arickath**
-
 Business Operations | Business Analytics | SQL | Power BI
-
 [GitHub Profile](https://github.com/PrajilaArickath)
